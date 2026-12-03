@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-todayreply",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "n8n nodes for TodayReply, the helpdesk for marketplace sellers: read conversations and start workflows on new messages, replies and closed conversations",
   "license": "MIT",
   "homepage": "https://todayreply.pl",
@@ -19,7 +19,7 @@
   ],
   "author": {
     "name": "TodayReply",
-    "email": "kontakt@todayreply.pl"
+    "email": "szymon.lakomy15@gmail.com"
   },
   "scripts": {
     "build": "n8n-node build",

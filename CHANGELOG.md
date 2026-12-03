@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Author e-mail changed.
+
 ## 0.1.1
 
 First public release (0.1.0 was staged on npm and never published).
