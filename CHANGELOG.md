@@ -1,0 +1,7 @@
+# Changelog
+
+## 0.1.0
+
+- TodayReply node: Conversation → Get Many and Conversation → Get (read-only, public API v1).
+- TodayReply Trigger: message.received, message.sent and thread.closed webhooks with HMAC-SHA256 signature check.
+- TodayReply API credential: API key, webhook secret, base URL.

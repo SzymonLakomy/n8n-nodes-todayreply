@@ -1,0 +1,78 @@
+{
+  "about": "One webhook delivery signed the way the TodayReply backend signs it (backend/app/webhooks.py) and a sample of every event. backend/tests/test_n8n_package.py checks this file against the backend, test/trigger.test.mjs checks the trigger against this file.",
+  "secret": "fixture-secret-for-tests-only",
+  "timestamp": 1794700800,
+  "body": "{\"event\":\"message.received\",\"created_at\":1794700800123,\"data\":{\"thread\":{\"id\":1234,\"channel_id\":7,\"channel_type\":\"allegro\",\"kind\":\"message\",\"customer\":\"kupujacy_123\",\"subject\":\"Pytanie o zamówienie\",\"status\":\"open\",\"order_ref\":\"8f2c4a10-4f8e-11f1-9c2b-0b1d2f3a4c5d\"},\"message\":{\"id\":98765,\"author\":\"customer\",\"body\":\"Dzień dobry, kiedy wyślecie paczkę?\",\"created_at\":1794700790000}}}",
+  "signature": "t=1794700800,v1=40e83768662b616aff61f49fe7af89da3a3616dce5ec0ce128425e15682c3273",
+  "events": [
+    "message.received",
+    "message.sent",
+    "thread.closed"
+  ],
+  "samples": {
+    "message.received": {
+      "event": "message.received",
+      "created_at": 1794700800123,
+      "data": {
+        "thread": {
+          "id": 1234,
+          "channel_id": 7,
+          "channel_type": "allegro",
+          "kind": "message",
+          "customer": "kupujacy_123",
+          "subject": "Pytanie o zamówienie",
+          "status": "open",
+          "order_ref": "8f2c4a10-4f8e-11f1-9c2b-0b1d2f3a4c5d"
+        },
+        "message": {
+          "id": 98765,
+          "author": "customer",
+          "body": "Dzień dobry, kiedy wyślecie paczkę?",
+          "created_at": 1794700790000
+        }
+      }
+    },
+    "message.sent": {
+      "event": "message.sent",
+      "created_at": 1794700860123,
+      "data": {
+        "thread": {
+          "id": 1234,
+          "channel_id": 7,
+          "channel_type": "allegro",
+          "kind": "message",
+          "customer": "kupujacy_123",
+          "subject": "Pytanie o zamówienie",
+          "status": "pending",
+          "order_ref": "8f2c4a10-4f8e-11f1-9c2b-0b1d2f3a4c5d"
+        },
+        "message": {
+          "author": "agent",
+          "body": "Dzień dobry, paczka wyjdzie dziś do 15:00.",
+          "created_at": 1794700860123
+        }
+      }
+    },
+    "thread.closed": {
+      "event": "thread.closed",
+      "created_at": 1794700920123,
+      "data": {
+        "thread": {
+          "id": 1234,
+          "channel_id": 7,
+          "channel_type": "allegro",
+          "kind": "message",
+          "customer": "kupujacy_123",
+          "subject": "Pytanie o zamówienie",
+          "status": "closed",
+          "order_ref": "8f2c4a10-4f8e-11f1-9c2b-0b1d2f3a4c5d"
+        }
+      }
+    },
+    "ping": {
+      "event": "ping",
+      "created_at": 1794700800123,
+      "data": {}
+    }
+  }
+}
