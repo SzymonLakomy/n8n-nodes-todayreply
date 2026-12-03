@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+First public release (0.1.0 was staged on npm and never published).
+
 ## 0.1.0
 
 - TodayReply node: Conversation → Get Many and Conversation → Get (read-only, public API v1).
